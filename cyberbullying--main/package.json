@@ -1,0 +1,24 @@
+{
+  "name": "cyberbullying-hate-speech-detection-platform",
+  "version": "1.0.0",
+  "description": "Full-stack AI platform to detect cyberbullying and hate speech using React, Node.js, Express, MongoDB, and Python Scikit-learn.",
+  "scripts": {
+    "setup": "python3 model/train_model.py && cd server && npm install && cd ../client && npm install",
+    "train": "python3 model/train_model.py",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "cyberbullying",
+    "hate-speech",
+    "machine-learning",
+    "tfidf",
+    "scikit-learn",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT"
+}
